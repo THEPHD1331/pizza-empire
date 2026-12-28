@@ -1,0 +1,38 @@
+# Pizza Empire
+
+A local browser tycoon about growing and automating a pizza restaurant. Make one pizza, serve guests, hire staff and reinvest in space and automation. Ingredient purchases, restocking and recipe selection are no longer part of play.
+
+## Run locally
+
+Use Node.js 24 and npm.
+
+```sh
+npm ci
+npm run dev
+```
+
+Open the local address printed by Vite. On Windows, use `npm.cmd` if PowerShell blocks npm scripts. The game runs without an account or external services.
+
+## Play
+
+Select **Start tutorial**. Move with WASD, arrow keys or the touch joystick. Use E or the action button at a highlighted station.
+
+1. Accept an order at the counter.
+2. Prepare pizza at the prep table, collect the base and bake it at the oven.
+3. Collect the pizza, serve it and collect payment at the counter.
+4. Open **Kitchen → Staff** after six paid orders to hire a chef and cashier. Waiters and cleaners unlock after eight orders. Staff earn experience and receive salaries.
+5. Open **Edit layout** to pause play and place, rotate, move or sell equipment, seating and decorations. Structural controls expand the floor, change the name and palette, and paint tiles. Choose **Done** to resume. **Build & expand** also offers automation upgrades.
+
+Guests can dine in or take away. Staff can operate the restaurant while you watch. Use the pause control or Escape to pause. The guide pauses play, and switching away from the game pauses it too. Reloading starts a fresh session.
+
+## Checks
+
+```sh
+npm run typecheck
+npm test
+npm run build
+npx playwright install chromium
+npm run test:e2e
+```
+
+See [game design](docs/GAME_DESIGN.md), [architecture](docs/ARCHITECTURE.md), [roadmap](docs/ROADMAP.md) and [progress](docs/PROGRESS.md) for the current scope. Art is original and the game is silent.
